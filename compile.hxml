@@ -1,0 +1,9 @@
+-hl out/main.c
+-main Main
+-cp source
+-lib openfl
+-lib flixel-addons
+-lib flixel
+-lib lime
+-lib random
+--macro flixel.system.macros.FlxDefines.run()
